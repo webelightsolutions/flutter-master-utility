@@ -160,7 +160,7 @@ extension DateTimeExtension on DateTime {
   ///
   /// 2020-04-03T11:57:00
   String toDateTimeString() {
-    return DateFormat('yyyy-MM-ddThh:mm:ss').format(this);
+    return DateFormat('yyyy-MM-ddTHH:mm:ss').format(this);
   }
 
   /// DATE TIME CUSTOM FORMATTER
@@ -276,7 +276,7 @@ extension DateTimeExtension on DateTime {
         return DateFormat(hourMinuteSecond).format(this);
 
       default:
-        return DateFormat(customFormat ?? 'yyyy-MM-ddThh:mm:ss').format(this);
+        return DateFormat(customFormat ?? 'yyyy-MM-ddTHH:mm:ss').format(this);
     }
   }
 
